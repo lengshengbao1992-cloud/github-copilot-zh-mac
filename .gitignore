@@ -1,0 +1,19 @@
+# Never commit GitHub's files or any patched copy of the app.
+# This repository distributes only our own dictionary and scripts.
+*.app/
+*.bak
+*.dmg
+*.zip
+*.tar.gz
+github
+GitHub-Copilot-darwin-arm64.zip
+text_const.bin
+text_cstring.bin
+__pycache__/
+*.pyc
+.DS_Store
+# local test artifacts
+research/bundles/
+research/app/
+research/*.tar.gz
+dryrun_report.json
